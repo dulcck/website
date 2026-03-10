@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея інтер'єрів від Nano Banana</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 30px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 1200px;
+        }
+
+        .gallery-item {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.2s ease-in-out;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.02);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .description {
+            padding: 15px;
+        }
+
+        .style-title {
+            font-weight: bold;
+            color: #e67e22;
+            margin-bottom: 5px;
+        }
+
+        .details {
+            font-size: 0.9em;
+            color: #7f8c8d;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Галерея інтер'єрів Nano Banana 2</h1>
+
+    <div class="gallery">
+        
+        <div class="gallery-item">
+            <img src="https://lh3.googleusercontent.com/pw/AP1GczNBX8f2q20t5R1gM_4XfR2j_p5t3M5N7_n8P9X0q_w6k8R9-3-P_r5j_k8R9X0q_w6k8R9-3-P_r5j_k8R9X0q_w6k8R9-3-P_r5j=w1200-h630-no" alt="Скандинавський і мінімалізм">
+            <div class="description">
+                <div class="style-title">Скандинавський і мінімалізм</div>
+                <div class="details">Світлі відтінки, натуральне дерево, м'які текстури, затишок і простота.</div>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://lh3.googleusercontent.com/pw/AP1GczOP08E6_E8Z5P6s_5P_r5j_k8R9X0q_w6k8R9-3-P_r5j_k8R9X0q_w6k8R9-3-P_r5j_k8R9X0q_w6k8R9-3-P_r5j=w1200-h630-no" alt="Лофт і мінімалізм">
+            <div class="description">
+                <div class="style-title">Лофт і мінімалізм</div>
+                <div class="details">Індустріальні елементи, бетон, метал, великі вікна, суворий, але чистий вигляд.</div>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://lh3.googleusercontent.com/pw/AP1GczO_L-E8Z5P6s_5P_r5j_k8R9X0q_w6k8R9-3-P_r5j_k8R9X0q_w6k8R9-3-P_r5j_k8R9X0q_w6k8R9-3-P_r5j=w1200-h630-no" alt="Хай-тек і скандинавський">
+            <div class="description">
+                <div class="style-title">Хай-тек і скандинавський</div>
+                <div class="details">Розумні технології в поєднанні з теплими дерев'яними елементами, футуристичне освітлення.</div>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://lh3.googleusercontent.com/pw/AP1GczM_L-E8Z5P6s_5P_r5j_k8R9X0q_w6k8R9-3-P_r5j_k8R9X0q_w6k8R9-3-P_r5j_k8R9X0q_w6k8R9-3-P_r5j=w1200-h630-no" alt="Мінімалізм і хай-тек">
+            <div class="description">
+                <div class="style-title">Мінімалізм і хай-тек</div>
+                <div class="details">Глянцеві поверхні, прихована техніка, голографічні інтерфейси, стерильність і технологічність.</div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
